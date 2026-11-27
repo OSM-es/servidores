@@ -14,3 +14,7 @@ echo '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url='htt
 # Redirección de openstreetmap.es/catastro a la wiki
 mkdir /var/www/html/catastro
 echo '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url='https://wiki.openstreetmap.org/wiki/ES:Catastro_espa%C3%B1ol/Importaci%C3%B3n_de_edificios'" /></head></html>' > /var/www/html/catastro/index.html
+
+# Redirección de https://stats.uptimerobot.com/mPAwOupBr3 a status
+mkdir /var/www/html/status
+echo '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url='https://stats.uptimerobot.com/mPAwOupBr3'" /></head></html>' > /var/www/html/status/index.html
